@@ -28,3 +28,4 @@ data_structure = [
 
 result = calculate_structure_sum(*data_structure)
 print(result)  # Вывод: 99
+#Ссылка на репозиторий: https://github.com/VitaliyMenyaylo/Urban-lesson/blob/main/modyle_3_7.py
